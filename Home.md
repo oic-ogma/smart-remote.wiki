@@ -1,1 +1,2 @@
-hidehide wikiへようこそ。
+hidehide wikiへようこそ。hideyasu
+
