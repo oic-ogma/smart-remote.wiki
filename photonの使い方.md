@@ -12,6 +12,7 @@ https://api.particle.io/v1/devices/{photonのデバイスID}/{ほしいデータ
 https://api.particle.io/v1/devices/12345678/hoge?access_token=abcdefg
 
 返り値
+
 {
   "cmd": "VarReturn",
   "name": "hoge",
@@ -26,4 +27,5 @@ https://api.particle.io/v1/devices/12345678/hoge?access_token=abcdefg
     "product_id": 6
   }
 }
+
 こんなjsonが返ってくる
