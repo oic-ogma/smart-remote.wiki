@@ -1,6 +1,7 @@
 apiの説明
 
 https://api.particle.io/v1/devices/{photonのデバイスID}/{ほしいデータの名前}?access_token={photonのアクセストークン}
+
 これを叩けばいけるはず
 
 例
