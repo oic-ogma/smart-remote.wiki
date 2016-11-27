@@ -29,3 +29,7 @@ https://api.particle.io/v1/devices/12345678/hoge?access_token=abcdefg
 }
 
 こんなjsonが返ってくる
+
+#受信モードの切り替え方
+POST https://api.particle.io/v1/devices/{photonのデバイスID}/irReceive
+で受信モードに切り替えれます
