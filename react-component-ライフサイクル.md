@@ -1,0 +1,1 @@
+![](http://www.fastpic.jp/images.php?file=4320489674.png)
