@@ -120,3 +120,6 @@ irReceiveData1
 irReceiveData2
 に分けてクラウド変数に保存されます。
 詳しくはparticleのlogをみたらわかると思います。
+
+後はphotonチャンネルにhtmlおいてるので
+それを見ると動かせると思います
